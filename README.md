@@ -2,6 +2,18 @@
 
 YT Auto Pro is an Android app for a smoother, more convenient YouTube experience. This repository provides the trial version only.
 
+## Features
+
+- No dongle required
+- 7:3 split-screen layout
+- Search
+- Voice search
+- Equalizer (EQ)
+- Built-in web browser
+- Customizable settings and themes
+- Safety consent
+- 3-day free trial
+
 ## Download the Trial APK
 
 [Download the trial APK](https://github.com/alain710-blip/yt-auto-pro/raw/main/YouTubeAutoTrialInstaller_v272_v300.51.apk)
