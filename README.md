@@ -10,31 +10,31 @@ YT Auto Pro is an Android app for a smoother, more convenient YouTube experience
 
 ### Split Screen
 
-<img src="1.png" width="720" alt="Split screen">
+<img src="1.webp" width="720" alt="Split screen">
 
 ### Equalizer
 
-<img src="2.png" width="720" alt="Equalizer">
+<img src="2.webp" width="720" alt="Equalizer">
 
 ### Search
 
-<img src="3.png" width="720" alt="Search">
+<img src="3.webp" width="720" alt="Search">
 
 ### Voice
 
-<img src="4.png" width="720" alt="Voice">
+<img src="4.webp" width="720" alt="Voice">
 
 ### Web
 
-<img src="5.png" width="720" alt="Web">
+<img src="5.webp" width="720" alt="Web">
 
 ### Settings
 
-<img src="6.png" width="720" alt="Settings">
+<img src="6.webp" width="720" alt="Settings">
 
 ### Safety
 
-<img src="cc.png" width="720" alt="Safety">
+<img src="cc.webp" width="720" alt="Safety">
 
 ## More Information
 
