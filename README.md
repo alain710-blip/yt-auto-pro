@@ -13,6 +13,9 @@ YT Auto Pro is an Android app for a smoother, more convenient YouTube experience
 - Customizable settings and themes
 - Safety consent
 - 3-day free trial
+- Mirroring feature (new in v300.58)
+- iOS 27 theme
+- UI 9.5 theme
 
 ## Download the Trial APK
 
